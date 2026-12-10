@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Dart Bank logo</title>
+  <rect width="256" height="256" rx="56" fill="#E8A93A"/>
+  <g fill="none" stroke="#1B1B1F" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="86" stroke-width="16"/>
+    <path d="M92 98 L122 128 L92 158" stroke-width="20"/>
+    <path d="M136 158 H170" stroke-width="20"/>
+  </g>
+</svg>
